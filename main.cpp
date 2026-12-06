@@ -6,7 +6,7 @@
 using namespace std;
 
 // ==========================================
-// 1. STUDENT STRUCTURE
+// 1. STUDENT STRUCTURE FOR STORING STUDENT INFORMATION
 // ==========================================
 
 struct Student {
