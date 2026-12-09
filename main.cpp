@@ -1,7 +1,7 @@
 
 /*
 ========================================================
-             STUDENT MANAGEMENT SYSTEMS
+             STUDENT MANAGEMENT SYSTEM
 ========================================================
 
 Course       : Data Structures
