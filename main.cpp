@@ -1,3 +1,34 @@
+
+/*
+========================================================
+             STUDENT MANAGEMENT SYSTEM
+========================================================
+
+Course       : Data Structures
+Project      : Student Management System
+Language     : C++
+
+Developed By:
+1. Nebiyu Daniel - Student ID: 1702475
+2. Robel Getu - Student ID: 1702533
+
+Project Overview:
+This project is a menu-driven Student Management System
+developed using C++ and a manually implemented Doubly
+Linked List.
+
+Main Features:
+1. Insert student at beginning, end, and position.
+2. Display student records forward and backward.
+3. Search student by ID.
+4. Update student information.
+5. Delete student by ID.
+6. Count total students.
+7. Reject duplicate student IDs.
+
+========================================================
+*/
+
 #include <iostream>
 #include <string>
 #include <iomanip>
